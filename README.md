@@ -50,7 +50,7 @@ user_management/
 
 ⚙️ How to Run the Project:
 
-git clone https://github.com/your-username/django-user-management-system.git
+git clone https://github.com/Archanapola/django-user-management-system.git
 cd django-user-management-system
 python manage.py runserver
 
